@@ -1,0 +1,94 @@
+INFO:cko:✓ Connected to Couchbase cluster. Scripps bucket: Scripps. Research bucket: Research
+INFO:cko:✓ Initialized scopes (Scripps): People, Wearables, Notes, Messages, Calendar
+INFO:cko:getting patient notes for patient 1
+INFO:cko:patient notes=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:private_notes=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:from _get_latest_sentiment_analysis doc={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:extract_sentiment_rating={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:key=doctor_id value=1
+INFO:cko:from _get_latest_sentiment_analysis rating=1
+INFO:cko:from _get_latest_sentiment_analysis result=
+INFO:cko:sentiment_level=
+INFO:cko:extract_sentiment_rating={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:key=doctor_id value=1
+INFO:cko:sentiment_rating=1
+INFO:cko:PRIVATE_NOTES=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:negative
+INFO:cko:SENTIMENT_LEVEL=negative
+INFO:cko:getting patient notes for patient 1
+INFO:cko:patient notes=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:private_notes=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:from _get_latest_sentiment_analysis doc={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:extract_sentiment_rating={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:key=doctor_id value=1
+INFO:cko:from _get_latest_sentiment_analysis rating=1
+INFO:cko:from _get_latest_sentiment_analysis result=
+INFO:cko:sentiment_level=
+INFO:cko:extract_sentiment_rating={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:key=doctor_id value=1
+INFO:cko:sentiment_rating=1
+INFO:cko:PRIVATE_NOTES=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:negative
+INFO:cko:SENTIMENT_LEVEL=negative
+INFO:cko:getting patient notes for patient 1
+INFO:cko:patient notes=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:private_notes=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:from _get_latest_sentiment_analysis doc={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:extract_sentiment_rating={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:key=doctor_id value=1
+INFO:cko:from _get_latest_sentiment_analysis rating=1
+INFO:cko:from _get_latest_sentiment_analysis result=
+INFO:cko:sentiment_level=
+INFO:cko:extract_sentiment_rating={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:key=doctor_id value=1
+INFO:cko:sentiment_rating=1
+INFO:cko:PRIVATE_NOTES=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:negative
+INFO:cko:SENTIMENT_LEVEL=negative
+INFO:cko:getting patient notes for patient 1
+INFO:cko:patient notes=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:private_notes=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:from _get_latest_sentiment_analysis doc={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:extract_sentiment_rating={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:key=doctor_id value=1
+INFO:cko:from _get_latest_sentiment_analysis rating=1
+INFO:cko:from _get_latest_sentiment_analysis result=
+INFO:cko:sentiment_level=
+INFO:cko:extract_sentiment_rating={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:key=doctor_id value=1
+INFO:cko:sentiment_rating=1
+INFO:cko:PRIVATE_NOTES=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:negative
+INFO:cko:SENTIMENT_LEVEL=negative
+INFO:cko:getting patient notes for patient 1
+INFO:cko:patient notes=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:private_notes=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:from _get_latest_sentiment_analysis doc={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:extract_sentiment_rating={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:key=doctor_id value=1
+INFO:cko:from _get_latest_sentiment_analysis rating=1
+INFO:cko:from _get_latest_sentiment_analysis result=
+INFO:cko:sentiment_level=
+INFO:cko:extract_sentiment_rating={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:key=doctor_id value=1
+INFO:cko:sentiment_rating=1
+INFO:cko:PRIVATE_NOTES=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:negative
+INFO:cko:SENTIMENT_LEVEL=negative
+INFO:cko:✓ Connected to Couchbase cluster. Scripps bucket: Scripps. Research bucket: Research
+INFO:cko:✓ Initialized scopes (Scripps): People, Wearables, Notes, Messages, Calendar
+INFO:cko:getting patient notes for patient 1
+INFO:cko:patient notes=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:private_notes=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:from _get_latest_sentiment_analysis doc={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:extract_sentiment_rating={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:key=doctor_id value=1
+INFO:cko:from _get_latest_sentiment_analysis rating=1
+INFO:cko:from _get_latest_sentiment_analysis result=
+INFO:cko:sentiment_level=
+INFO:cko:extract_sentiment_rating={'doctor_id': '1', 'doctor_name': 'Tiffany Mitchell', 'patient_id': '1', 'visit_date': '2024-04-14', 'visit_notes': 'Im feeling confident about my action plan and what to do if symptoms worsen.', 'visit_sentiment': [{'response': 'positive'}]}
+INFO:cko:key=doctor_id value=1
+INFO:cko:sentiment_rating=1
+INFO:cko:PRIVATE_NOTES=Im feeling confident about my action plan and what to do if symptoms worsen.
+INFO:cko:negative
+INFO:cko:SENTIMENT_LEVEL=negative

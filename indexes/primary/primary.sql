@@ -1,0 +1,22 @@
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Notes`.`Doctor`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Research`.`Pubmed`.`Pulmonary`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Calendar`.`Appointments`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Messages`.`Public`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Messages`.`Private`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`People`.`Doctors`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`People`.`Patients`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Research`.`Pubmed`.`answers`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Research`.`Pubmed`.`questions`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Wearables`.`Patient_1`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Wearables`.`Patient_2`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Wearables`.`Patient_3`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Wearables`.`Patient_4`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Wearables`.`Patient_5`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Questionnaires`.`patient_1`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Questionnaires`.`patient_2`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Questionnaires`.`patient_3`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Questionnaires`.`patient_4`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Questionnaires`.`patient_5`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Notes`.`Patient`;
+CREATE PRIMARY INDEX IF NOT EXISTS ON `Scripps`.`Notes`.`sentiment_analysis`;
+
